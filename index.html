@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Claude Course Resources | Skilio</title>
+<meta name="description" content="All the resources, downloads, prompts and links you need to get the most out of the Skilio Claude course." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="https://skilio.com/">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">Skilio</span>
+    </a>
+    <nav class="nav">
+      <a href="https://skilio.com/">Home</a>
+      <a href="https://skilio.com/cursos/">Courses</a>
+      <a href="https://skilio.com/recursos-curso-claude/" aria-current="page">Resources</a>
+      <a href="https://skilio.com/blog/">Blog</a>
+      <a class="nav-cta" href="https://skilio.com/cursos/claude/">Enroll</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Claude Course · Student Resources</p>
+      <h1>Everything you need to master Claude</h1>
+      <p class="lede">
+        Welcome! On this page you'll find all the supporting materials for the Skilio Claude course:
+        lesson-by-lesson downloads, ready-to-use prompts, cheat sheets, official documentation links,
+        and the tools we use throughout the lessons. Bookmark it — we update it regularly.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#resources">Browse resources</a>
+        <a class="btn btn-ghost" href="#prompts">Prompt library</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quick-links">
+    <div class="container">
+      <h2 class="section-title">Quick links</h2>
+      <div class="grid grid-4">
+        <a class="card" href="#module-1">
+          <h3>Module 1</h3>
+          <p>Getting started with Claude</p>
+        </a>
+        <a class="card" href="#module-2">
+          <h3>Module 2</h3>
+          <p>Effective prompting</p>
+        </a>
+        <a class="card" href="#module-3">
+          <h3>Module 3</h3>
+          <p>Working with documents</p>
+        </a>
+        <a class="card" href="#module-4">
+          <h3>Module 4</h3>
+          <p>Automating with the API</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="resources">
+    <div class="container">
+      <h2 class="section-title">Course materials by module</h2>
+      <p class="section-sub">Downloadable exercises, slides and reference sheets for each module of the course.</p>
+
+      <article id="module-1" class="module">
+        <header class="module-head">
+          <span class="module-num">01</span>
+          <div>
+            <h3>Getting started with Claude</h3>
+            <p>What Claude is, the different models, and how to set up your account.</p>
+          </div>
+        </header>
+        <ul class="resource-list">
+          <li><a href="#">Slides — Introduction to Claude (PDF)</a></li>
+          <li><a href="#">Worksheet — Your first conversation</a></li>
+          <li><a href="#">Cheat sheet — Claude model comparison</a></li>
+          <li><a href="https://claude.ai/" target="_blank" rel="noopener">External — Sign in to Claude.ai</a></li>
+        </ul>
+      </article>
+
+      <article id="module-2" class="module">
+        <header class="module-head">
+          <span class="module-num">02</span>
+          <div>
+            <h3>Effective prompting</h3>
+            <p>Patterns, structures and frameworks for writing prompts that work.</p>
+          </div>
+        </header>
+        <ul class="resource-list">
+          <li><a href="#">Slides — Prompting fundamentals (PDF)</a></li>
+          <li><a href="#">Worksheet — Rewrite these prompts</a></li>
+          <li><a href="#">Cheat sheet — The 7 prompting patterns</a></li>
+          <li><a href="#">Template — Role / Task / Context / Format</a></li>
+        </ul>
+      </article>
+
+      <article id="module-3" class="module">
+        <header class="module-head">
+          <span class="module-num">03</span>
+          <div>
+            <h3>Working with documents and long context</h3>
+            <p>Upload files, summarize, extract data and chat over your own content.</p>
+          </div>
+        </header>
+        <ul class="resource-list">
+          <li><a href="#">Slides — Long context and Projects (PDF)</a></li>
+          <li><a href="#">Sample dataset — Customer feedback (CSV)</a></li>
+          <li><a href="#">Sample document — 40-page report (PDF)</a></li>
+          <li><a href="#">Worksheet — Extracting structured data</a></li>
+        </ul>
+      </article>
+
+      <article id="module-4" class="module">
+        <header class="module-head">
+          <span class="module-num">04</span>
+          <div>
+            <h3>Automating with the Claude API</h3>
+            <p>From your first API call to building small assistants and tools.</p>
+          </div>
+        </header>
+        <ul class="resource-list">
+          <li><a href="#">Slides — Intro to the Claude API (PDF)</a></li>
+          <li><a href="#">Starter repo — Python quickstart</a></li>
+          <li><a href="#">Starter repo — Node.js quickstart</a></li>
+          <li><a href="#">Worksheet — Build a customer-support bot</a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="prompts" class="prompts">
+    <div class="container">
+      <h2 class="section-title">Prompt library</h2>
+      <p class="section-sub">Copy-paste prompts that we use in the course. Adapt the bracketed parts to your needs.</p>
+      <div class="grid grid-3">
+        <div class="prompt-card">
+          <h3>Summarize a long document</h3>
+          <pre><code>You are an analyst. Read the document below and produce:
+1. A 5-bullet executive summary.
+2. The 3 most important risks.
+3. The 3 most important opportunities.
+
+Document:
+"""
+[PASTE TEXT HERE]
+"""</code></pre>
+        </div>
+        <div class="prompt-card">
+          <h3>Rewrite for a target audience</h3>
+          <pre><code>Rewrite the following text for [TARGET AUDIENCE].
+Keep all the facts. Change tone to [TONE].
+Maximum length: [N] words.
+
+Text:
+"""
+[PASTE TEXT HERE]
+"""</code></pre>
+        </div>
+        <div class="prompt-card">
+          <h3>Extract structured data</h3>
+          <pre><code>Extract the following fields from the text below
+and return them as JSON:
+- name
+- email
+- company
+- request_summary
+- priority (low | medium | high)
+
+Text:
+"""
+[PASTE TEXT HERE]
+"""</code></pre>
+        </div>
+        <div class="prompt-card">
+          <h3>Brainstorm partner</h3>
+          <pre><code>Act as a sparring partner. I'm working on [PROJECT].
+Ask me 5 sharp questions, one at a time, that will help me
+clarify the goal, the audience and the next step.
+Wait for my answer before moving on.</code></pre>
+        </div>
+        <div class="prompt-card">
+          <h3>Code review</h3>
+          <pre><code>Review the following code as a senior engineer.
+Focus on: correctness, readability, edge cases, security.
+Return: a bullet list of issues, each with severity
+(blocker / major / minor) and a suggested fix.
+
+Code:
+```
+[PASTE CODE HERE]
+```</code></pre>
+        </div>
+        <div class="prompt-card">
+          <h3>Meeting notes to action items</h3>
+          <pre><code>From the meeting notes below, produce:
+1. A 3-sentence summary.
+2. A table of action items with: owner, task, due date.
+3. Open questions that need a decision.
+
+Notes:
+"""
+[PASTE NOTES HERE]
+"""</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools">
+    <div class="container">
+      <h2 class="section-title">Tools we use in the course</h2>
+      <div class="grid grid-3">
+        <a class="tool" href="https://claude.ai/" target="_blank" rel="noopener">
+          <h3>Claude.ai</h3>
+          <p>The web app where most of the course is taught.</p>
+        </a>
+        <a class="tool" href="https://console.anthropic.com/" target="_blank" rel="noopener">
+          <h3>Anthropic Console</h3>
+          <p>To get an API key and run your first calls.</p>
+        </a>
+        <a class="tool" href="https://docs.anthropic.com/" target="_blank" rel="noopener">
+          <h3>Official documentation</h3>
+          <p>The reference we point to throughout the lessons.</p>
+        </a>
+        <a class="tool" href="https://www.anthropic.com/news" target="_blank" rel="noopener">
+          <h3>Anthropic News</h3>
+          <p>Stay up to date with new models and features.</p>
+        </a>
+        <a class="tool" href="https://github.com/anthropics" target="_blank" rel="noopener">
+          <h3>Anthropic on GitHub</h3>
+          <p>Official SDKs, cookbooks and example code.</p>
+        </a>
+        <a class="tool" href="https://www.anthropic.com/legal/aup" target="_blank" rel="noopener">
+          <h3>Usage Policies</h3>
+          <p>What you can and can't do with Claude.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>Do I need a paid Claude account to follow the course?</summary>
+        <p>No. You can follow most of the course with a free Claude.ai account. For the API module you will need an Anthropic Console account; we'll walk you through it.</p>
+      </details>
+      <details>
+        <summary>Will the resources on this page be updated?</summary>
+        <p>Yes. Every time Anthropic releases a relevant change, we update the affected lessons, prompts and cheat sheets on this page.</p>
+      </details>
+      <details>
+        <summary>Can I share these resources with my team?</summary>
+        <p>The materials are for students of the course. If you'd like to bring them into your company, get in touch and we'll arrange a team license.</p>
+      </details>
+      <details>
+        <summary>How do I report a broken link?</summary>
+        <p>Write to us at <a href="mailto:hola@skilio.com">hola@skilio.com</a> and we'll fix it as soon as possible.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <h2>Not enrolled in the course yet?</h2>
+      <p>Learn to use Claude with confidence — at work, in your studies, or on your own projects.</p>
+      <a class="btn btn-primary" href="https://skilio.com/cursos/claude/">See the Claude course</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="brand" href="https://skilio.com/">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">Skilio</span>
+      </a>
+      <p class="muted">Practical AI courses, in plain language.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>Skilio</h4>
+        <a href="https://skilio.com/">Home</a>
+        <a href="https://skilio.com/cursos/">Courses</a>
+        <a href="https://skilio.com/blog/">Blog</a>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <a href="#resources">Course materials</a>
+        <a href="#prompts">Prompt library</a>
+        <a href="#tools">Tools</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:hola@skilio.com">hola@skilio.com</a>
+        <a href="https://skilio.com/legal/">Legal</a>
+        <a href="https://skilio.com/privacidad/">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p class="muted">© Skilio. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
